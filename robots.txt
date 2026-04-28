@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://sppu-alpha.vercel.app/sitemap.xml
